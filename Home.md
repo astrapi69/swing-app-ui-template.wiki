@@ -24,6 +24,75 @@ In the `gradle.properties` file, there is also the property `mainClass`, which d
 The property `createIzPackInstaller` is set to `false`, and it needs to be set to `true` when we create the IzPack installer.
 For signing the jar file, if desired, there are also keystore properties that can be set.
 
+## Available Run Configurations
+
+1. **Build Configuration**
+   - **Name**: `swing-app-ui-template [build]`
+   - **Purpose**: This configuration is used to execute the Gradle `build` task. It compiles the project, runs tests, and packages the application as specified in your Gradle build file.
+   - **Details**:
+     - Task: `build`
+     - Script Parameters: *None*
+     - VM Options: *None*
+     - Debugging: Enabled for external processes.
+
+2. **Build with Warnings Mode**
+   - **Name**: `swing-app-ui-template [build --warning-mode all]`
+   - **Purpose**: Similar to the standard build configuration, but with an additional script parameter that enables Gradle's warning mode for all warnings. This is useful for identifying potential issues in your build process.
+   - **Details**:
+     - Task: `build`
+     - Script Parameters: `--warning-mode all`
+     - VM Options: *None*
+     - Debugging: Enabled for external processes.
+
+3. **Dependencies Report**
+   - **Name**: `swing-app-ui-template [dependencies]`
+   - **Purpose**: This configuration is used to generate a report of all dependencies in the project. It's useful for reviewing the libraries and versions your project relies on.
+   - **Details**:
+     - Task: `dependencies`
+     - Script Parameters: *None*
+     - VM Options: *None*
+     - Debugging: Enabled for external processes.
+
+4. **Dependency Updates**
+   - **Name**: `swing-app-ui-template [dependencyUpdates]`
+   - **Purpose**: This configuration checks for available updates for all dependencies used in the project.
+   - **Details**:
+     - Task: `dependencyUpdates`
+     - Script Parameters: *None*
+     - VM Options: *None*
+     - Debugging: Enabled for external processes.
+
+5. **JaCoCo Test Report**
+   - **Name**: `swing-app-ui-template [jacocoTestReport]`
+   - **Purpose**: This configuration is used to generate a code coverage report using JaCoCo.
+   - **Details**:
+     - Task: `jacocoTestReport`
+     - Script Parameters: *None*
+     - VM Options: *None*
+     - Debugging: Enabled for external processes.
+
+6. **JaCoCo Test Coverage Verification**
+   - **Name**: `swing-app-ui-template [jacocoTestCoverageVerification]`
+   - **Purpose**: Verifies if the code coverage meets the specified thresholds in the build.
+   - **Details**:
+     - Task: `jacocoTestCoverageVerification`
+     - Script Parameters: *None*
+     - VM Options: *None*
+     - Debugging: Enabled for external processes.
+
+7. **IzPack Create Installer**
+   - **Name**: `swing-app-ui-template [izPackCreateInstaller]`
+   - **Purpose**: This configuration is used to create an installer for the application using IzPack.
+   - **Details**:
+     - Task: `izPackCreateInstaller`
+     - Script Parameters: *None*
+     - VM Options: *None*
+     - Debugging: Enabled for external processes.
+
+
+
+
+
 ## Deployment Instructions
 
 Before creating a new version, consider the following changes:
