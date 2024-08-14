@@ -1,3 +1,15 @@
+
+## Preconditions
+
+To effectively use this template repository, familiarity with the following technologies is recommended:
+
+- **Java**: The core language used for development.
+- **Gradle**: The build automation tool used for project management.
+- **Swing**: The GUI widget toolkit used for creating the user interface.
+- **IzPack**: The installer framework for packaging the application.
+
+These technologies are essential for customizing and deploying your application using this template.
+
 ## Use This Template
 
 Go to the main page of this repository and click the dropdown-button 'Use this template' and select 'Create new repository'. This will bring you to the creation page of a new repository. Give your new repository a new name, description and select public or private and create the repository. Now you can check out your repository on your IDE, currently, I use IntelliJ, that's why I have also run configurations for it.
@@ -28,4 +40,3 @@ Before creating a new version, consider the following changes:
 The generated signed installation jar file can now be deployed for installation on any OS.
 
 For more detailed information, see the IzPack task in the `build.gradle` file or visit the [Gradle IzPack Plugin page](https://github.com/bmuschko/gradle-izpack-plugin).
-
