@@ -2,16 +2,7 @@
 
 Here are the documetation of all run configurations in the repository:
 
-1. **Build Configuration**
-   - **Name**: `swing-app-ui-template [build]`
-   - **Purpose**: This configuration is used to execute the Gradle `build` task. It compiles the project, runs tests, and packages the application as specified in your Gradle build file.
-   - **Details**:
-     - Task: `build`
-     - Script Parameters: *None*
-     - VM Options: *None*
-     - Debugging: Enabled for external processes.
-
-2. **Build with Warnings Mode**
+1. **Build with Warnings Mode**
    - **Name**: `swing-app-ui-template [build --warning-mode all]`
    - **Purpose**: Similar to the standard build configuration, but with an additional script parameter that enables Gradle's warning mode for all warnings. This is useful for identifying potential issues in your build process.
    - **Details**:
@@ -20,7 +11,25 @@ Here are the documetation of all run configurations in the repository:
      - VM Options: *None*
      - Debugging: Enabled for external processes.
 
-3. **Dependencies Report**
+2. **Build Configuration**
+   - **Name**: `swing-app-ui-template [build]`
+   - **Purpose**: This configuration is used to execute the Gradle `build` task. It compiles the project, runs tests, and packages the application as specified in your Gradle build file.
+   - **Details**:
+     - Task: `build`
+     - Script Parameters: *None*
+     - VM Options: *None*
+     - Debugging: Enabled for external processes.
+
+3. **Clean Task**
+   - **Name**: `swing-app-ui-template [clean]`
+   - **Purpose**: This configuration is used to clean the project by deleting the `build` directory.
+   - **Details**:
+     - Task: `clean`
+     - Script Parameters: *None*
+     - VM Options: *None*
+     - Debugging: Enabled for external processes.
+
+4. **Dependencies Report**
    - **Name**: `swing-app-ui-template [dependencies]`
    - **Purpose**: This configuration is used to generate a report of all dependencies in the project. It's useful for reviewing the libraries and versions your project relies on.
    - **Details**:
@@ -28,21 +37,12 @@ Here are the documetation of all run configurations in the repository:
      - Script Parameters: *None*
      - VM Options: *None*
      - Debugging: Enabled for external processes.
-
-4. **Dependency Updates**
-   - **Name**: `swing-app-ui-template [dependencyUpdates]`
-   - **Purpose**: This configuration checks for available updates for all dependencies used in the project.
+     
+5. **IzPack Create Installer**
+   - **Name**: `swing-app-ui-template [izPackCreateInstaller]`
+   - **Purpose**: This configuration is used to create an installer for the application using IzPack.
    - **Details**:
-     - Task: `dependencyUpdates`
-     - Script Parameters: *None*
-     - VM Options: *None*
-     - Debugging: Enabled for external processes.
-
-5. **JaCoCo Test Report**
-   - **Name**: `swing-app-ui-template [jacocoTestReport]`
-   - **Purpose**: This configuration is used to generate a code coverage report using JaCoCo.
-   - **Details**:
-     - Task: `jacocoTestReport`
+     - Task: `izPackCreateInstaller`
      - Script Parameters: *None*
      - VM Options: *None*
      - Debugging: Enabled for external processes.
@@ -56,15 +56,15 @@ Here are the documetation of all run configurations in the repository:
      - VM Options: *None*
      - Debugging: Enabled for external processes.
 
-7. **IzPack Create Installer**
-   - **Name**: `swing-app-ui-template [izPackCreateInstaller]`
-   - **Purpose**: This configuration is used to create an installer for the application using IzPack.
+7. **JaCoCo Test Report**
+   - **Name**: `swing-app-ui-template [jacocoTestReport]`
+   - **Purpose**: This configuration is used to generate a code coverage report using JaCoCo.
    - **Details**:
-     - Task: `izPackCreateInstaller`
+     - Task: `jacocoTestReport`
      - Script Parameters: *None*
      - VM Options: *None*
      - Debugging: Enabled for external processes.
-
+     
 8. **Jar Task**
    - **Name**: `swing-app-ui-template [jar]`
    - **Purpose**: This configuration is used to generate the jar file for the project.
@@ -136,17 +136,8 @@ Here are the documetation of all run configurations in the repository:
       - Script Parameters: *None*
       - VM Options: *None*
       - Debugging: Enabled for external processes.
-
-16. **Clean Task**
-   - **Name**: `swing-app-ui-template [clean]`
-   - **Purpose**: This configuration is used to clean the project by deleting the `build` directory.
-   - **Details**:
-     - Task: `clean`
-     - Script Parameters: *None*
-     - VM Options: *None*
-     - Debugging: Enabled for external processes.
-
-17. **Version Catalog Format**
+      
+16. **Version Catalog Format**
    - **Name**: `swing-app-ui-template [versionCatalogFormat]`
    - **Purpose**: Formats the version catalog file for the project.
    - **Details**:
@@ -155,7 +146,7 @@ Here are the documetation of all run configurations in the repository:
      - VM Options: *None*
      - Debugging: Enabled for external processes.
 
-18. **Version Catalog Update**
+17. **Version Catalog Update**
    - **Name**: `swing-app-ui-template [versionCatalogUpdate]`
    - **Purpose**: Updates the version catalog file with the latest versions.
    - **Details**:
@@ -164,7 +155,7 @@ Here are the documetation of all run configurations in the repository:
      - VM Options: *None*
      - Debugging: Enabled for external processes.
 
-19. **With All Dependencies Jar**
+18. **With All Dependencies Jar**
    - **Name**: `swing-app-ui-template [withAllDependendiesJar]`
    - **Purpose**: This configuration is used to create a jar file that includes all dependencies.
    - **Details**:
