@@ -13,6 +13,17 @@ Execution failed for task ':jar'.
 > Could not get unknown property 'release.key.alias' for root project 'key-pair-cert-generator' of type org.gradle.api.Project.
 
 ```
+This error means that the property 'release.key.alias' for the keystore is not set. In the project gradle.properties they are the following properties for the keystore:
+```
+##############################
+# keystore properties keys   #
+##############################
+storeFile=release.store.file
+storeType=release.store.type
+storePassword=release.store.password
+keyPassword=release.key.password
+keyAlias=release.key.alias
+```
 
 ### Solution
 
