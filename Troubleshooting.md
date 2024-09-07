@@ -1,4 +1,6 @@
-## Error messages
+### Error messages
+
+## unknown property
 
 Following error indicates that you did not create a keystore for sign all classes:
 
@@ -25,6 +27,20 @@ keyPassword=release.key.password
 keyAlias=release.key.alias
 ```
 
-### Solution
+# Solution
 
-You have to create a keystore and set the properties.
+You have to create a keystore and set the properties. 
+Follow the same pattern as described in this [article](https://asterios-raptis.medium.com/protect-sensible-data-in-your-build-gradle-file-27c908293711).
+
+## jarsigner returned: 1
+
+Additionally, you may encounter the error:
+
+```
+> jarsigner returned: 1
+```
+
+This can occur if the path to the keystore is not properly set in the `~/.gradle/gradle.properties`.
+
+
+
