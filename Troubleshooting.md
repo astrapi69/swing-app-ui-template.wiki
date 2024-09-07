@@ -1,4 +1,4 @@
-# Installation Jar is not Generated
+# Installation Jar Is Not Generated
 
 If no installation jar file is generated, ensure that the `createIzPackInstaller` property is set to `true`.
 
