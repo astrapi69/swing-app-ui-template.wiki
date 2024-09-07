@@ -1,6 +1,6 @@
 # Error messages
 
-## unknown property
+## Error Message:unknown property
 
 Following error indicates that you did not create a keystore for sign all classes:
 
