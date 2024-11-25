@@ -33,7 +33,10 @@ Before creating a new version, consider the following changes:
 1. Change all SNAPSHOT versions in the following files:
     * `CHANGELOG.md`
     * `gradle.properties`
-2. Set the property `createIzPackInstaller` to `true` in the `gradle.properties` file.
+    * `src/main/resources/ui/messages.properties`
+    * in the info dialog
+
+2. Set the property `createIzPackInstaller` to `true`(for testing the snapshot version) in the `gradle.properties` file or set a release version. This is for the initiation of the sign process of the jars.
 3. Execute the `clean` task to delete the `build` directory.
 4. Execute the first the `build` and after the `withAllDependendiesJar` task to create the jars with the suffix `*.jar` and `*-all.jar`.
 5. Execute the `jar` task process with Gradle. This will generate the jar files in the `build/libs` directory and the signed jar files in the `build/signed` directory.
