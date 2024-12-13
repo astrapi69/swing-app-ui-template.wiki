@@ -2,46 +2,71 @@
 
 To effectively use this template repository, familiarity with the following technologies is recommended:
 
-- **Java**: The core language used for development.
-- **Gradle**: The build automation tool used for project management.
-- **Swing**: The GUI widget toolkit used for creating the user interface.
-- **IzPack**: The installer framework for packaging the application.
+- **Java**: The primary programming language for development.
+- **Gradle**: The build automation tool used for dependency management and project tasks.
+- **Swing**: The GUI toolkit for creating the application's user interface.
+- **IzPack**: The installer framework for packaging and distributing the application.
 
-These technologies are essential for customizing and deploying your application using this template.
+These technologies are essential for customizing and deploying applications using this template.
 
-# How To Use This Template
+## How to Use This Template
 
-Go to the main page of this repository and click the dropdown-button 'Use this template' and select 'Create new repository'. This will bring you to the creation page of a new repository. Give your new repository a new name, description and select public or private and create the repository. Now you can check out your repository on your IDE, currently, I use IntelliJ, that's why I have also run configurations for it.
+1. **Create a New Repository**:
+   - Navigate to the main page of this repository.
+   - Click the 'Use this template' dropdown button and select 'Create a new repository'.
+   - On the repository creation page, provide a name, description, and visibility setting (public or private) for your new repository, then click 'Create repository'.
 
-Go to the unit test class `io.github.astrapi69.InitialTemplateTest` and set your description for your repository in the
-disabled unit test method `testRenameToConcreteProject`. Then enable the unit test method `testRenameToConcreteProject` by
-commenting out or deleting the annotation `@Disabled` and running it afterward. This will rename your Gradle project and all related run configurations.
+2. **Set Up in Your IDE**:
+   - Clone your new repository to your development environment.
+   - Open it in your IDE. (For example, IntelliJ is recommended as this template includes IntelliJ run configurations.)
 
-Check if the run configurations are added to git; if not, add them to git.
+3. **Update Project Details**:
+   - Open the unit test class `io.github.astrapi69.InitialTemplateTest`.
+   - Set your repository description in the disabled test method `testRenameToConcreteProject`.
+   - Enable the method by removing or commenting out the `@Disabled` annotation and run the test. This renames the Gradle project and updates all related run configurations.
 
-In the `gradle.properties` file, alter or modify all properties to match your repository properties.
-In the `gradle.properties` file, there is also the property `mainClass`, which defines the class that contains the main method and starts the JFrame.
-The property `createIzPackInstaller` is set to `false`, and it needs to be set to `true` when we create the IzPack installer.
-For signing the jar file, if desired, there are also keystore properties that can be set.
+4. **Verify and Commit Run Configurations**:
+   - Ensure the updated run configurations are added to version control. If not, add them manually.
 
-For the documentation of all run configurations see [Idea-Run-Configurations](https://github.com/astrapi69/swing-app-ui-template/wiki/Idea-Run-Configurations)
+5. **Update Properties**:
+   - Modify all properties in the `gradle.properties` file to match your repository details.
+   - Set the `mainClass` property to the fully qualified name of the class containing the main method (which starts the JFrame).
+   - If creating an IzPack installer, set `createIzPackInstaller` to `true`.
+   - For JAR signing, update the keystore properties as needed.
+
+6. **Refer to Additional Documentation**:
+   - Detailed information on run configurations is available in the [Idea-Run-Configurations Wiki](https://github.com/astrapi69/swing-app-ui-template/wiki/Idea-Run-Configurations).
 
 ## Deployment Instructions
 
-Before creating a new version, consider the following changes:
+Before creating a new version, ensure the following steps are completed:
 
-1. Change all SNAPSHOT versions in the following files:
-    * `CHANGELOG.md`
-    * `gradle.properties`
-    * `src/main/resources/ui/messages.properties`
-    * in the info dialog
+1. **Update Version Information**:
+   - Change all `SNAPSHOT` versions in:
+     - `CHANGELOG.md`
+     - `gradle.properties`
+     - `src/main/resources/ui/messages.properties`
+     - The application's info dialog.
 
-2. Set the property `createIzPackInstaller` to `true`(for testing the snapshot version) in the `gradle.properties` file or set a release version(if release version you do not have to set the property `createIzPackInstaller`). This is for the initiation of the sign process of the jars.
-3. Execute the `clean` task to delete the `build` directory.
-4. Execute first the `build` task and after the `withAllDependendiesJar` task to create the jars with the suffix `*.jar` and `*-all.jar`.
-5. Execute the `signJar` task process with Gradle. This will generate the jar files in the `build/signed` directory from the jar files in the `build/libs` directory.
-6. For create now the installer jar file run the `izPackCreateInstaller` task. This will automatically get the signed jar file and generate the installation jar file in the project's distributions directory `build/distributions`.
+2. **Prepare for Release**:
+   - Set the `createIzPackInstaller` property to `true` in `gradle.properties` (for testing the snapshot version).
+   - For a release version, set the release version and omit the `createIzPackInstaller` property.
 
-The generated signed installation jar file can now be deployed for installation on any OS.
+3. **Clean Build Directory**:
+   - Execute the `clean` Gradle task to remove the `build` directory.
 
-For more detailed information, see the IzPack task in the `build.gradle` file or visit the [Gradle IzPack Plugin page](https://github.com/bmuschko/gradle-izpack-plugin).
+4. **Build Project**:
+   - Run the `build` task to compile the project.
+   - Run the `withAllDependendiesJar` task to create JAR files (`*.jar` and `*-all.jar`).
+
+5. **Sign JAR Files**:
+   - Execute the `signJar` task to sign the JAR files. Signed JARs will be available in the `build/signed` directory.
+
+6. **Create Installer**:
+   - Run the `izPackCreateInstaller` task to generate the installer JAR file.
+   - The installer JAR will be available in the `build/distributions` directory.
+
+7. **Deploy the Installer**:
+   - The signed installation JAR file can now be deployed and used for application installation on any OS.
+
+For additional details, refer to the IzPack task in the `build.gradle` file or visit the [Gradle IzPack Plugin page](https://github.com/bmuschko/gradle-izpack-plugin).
