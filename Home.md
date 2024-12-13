@@ -36,11 +36,11 @@ Before creating a new version, consider the following changes:
     * `src/main/resources/ui/messages.properties`
     * in the info dialog
 
-2. Set the property `createIzPackInstaller` to `true`(for testing the snapshot version) in the `gradle.properties` file or set a release version. This is for the initiation of the sign process of the jars.
+2. Set the property `createIzPackInstaller` to `true`(for testing the snapshot version) in the `gradle.properties` file or set a release version(if release version you do not have to set the property `createIzPackInstaller`). This is for the initiation of the sign process of the jars.
 3. Execute the `clean` task to delete the `build` directory.
-4. Execute the first the `build` and after the `withAllDependendiesJar` task to create the jars with the suffix `*.jar` and `*-all.jar`.
-5. Execute the `jar` task process with Gradle. This will generate the jar files in the `build/libs` directory and the signed jar files in the `build/signed` directory.
-6. Run the `izPackCreateInstaller` task. This will automatically get the signed jar file and generate the installation jar file in the project's distributions directory `build/distributions`.
+4. Execute first the `build` task and after the `withAllDependendiesJar` task to create the jars with the suffix `*.jar` and `*-all.jar`.
+5. Execute the `signJar` task process with Gradle. This will generate the jar files in the `build/signed` directory from the jar files in the `build/libs` directory.
+6. For create now the installer jar file run the `izPackCreateInstaller` task. This will automatically get the signed jar file and generate the installation jar file in the project's distributions directory `build/distributions`.
 
 The generated signed installation jar file can now be deployed for installation on any OS.
 
